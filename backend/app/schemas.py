@@ -29,3 +29,4 @@ class EntryPayload(BaseModel):
 class ActionPayload(BaseModel):
     action: str
     remark: str | None = None
+    receipt: dict[str, Any] | None = None
